@@ -1,0 +1,4 @@
+{
+    "dotnet.defaultSolution": "Spell.slnx",
+    "git.pruneOnFetch": true
+}
