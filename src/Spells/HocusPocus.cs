@@ -51,11 +51,7 @@ namespace Spells
         /// </summary>
         private static byte[] GenerateRandomBytes(int length)
         {
-            var result = new byte[length];
-            using (var rng = new RNGCryptoServiceProvider())
-                rng.GetBytes(result);
-
-            return result;
+            return RandomNumberGenerator.GetBytes(length);
         }
     }
 }
